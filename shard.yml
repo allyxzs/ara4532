@@ -1,0 +1,10 @@
+name: ara4532
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Dice & Luck in Games Chronicler — dice & luck in games chronicler with timeline, milestones, notes and retrospective (ARA 4532, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4532:
+    main: src/main.cr
